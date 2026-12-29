@@ -7,7 +7,7 @@ export interface Line { role: 'agent' | 'caller'; text: string; final: boolean }
 export interface SavedLead { id: string; at: string; mode: 'call' | 'replay'; lead: Lead; transcript: Line[] }
 
 const KEY = import.meta.env.VITE_VAPI_PUBLIC_KEY as string | undefined;
-const STORE = 'parley.leads.v1';
+const STORE = 'sunline.leads.v1';
 export const hasKey = Boolean(KEY);
 
 function load(): SavedLead[] {

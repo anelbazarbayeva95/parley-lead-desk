@@ -77,7 +77,7 @@ function History({ saved, onClear }: { saved: SavedLead[]; onClear: () => void }
             {open === s.id && (
               <div className="detail">
                 {s.transcript.map((l, i) => (
-                  <p key={i} className={l.role}><span className="label">{l.role === 'agent' ? 'Parley' : 'Caller'}</span>{l.text}</p>
+                  <p key={i} className={l.role}><span className="label">{l.role === 'agent' ? 'Sunline' : 'Caller'}</span>{l.text}</p>
                 ))}
               </div>
             )}
@@ -96,19 +96,19 @@ export default function App() {
 
   const status =
     c.state === 'connecting' ? 'Connecting' :
-    c.state === 'live' ? (c.mode === 'replay' ? 'Scripted replay, no call' : c.speaking ? 'Parley is speaking' : 'Listening') :
+    c.state === 'live' ? (c.mode === 'replay' ? 'Scripted replay, no call' : c.speaking ? 'Sunline is speaking' : 'Listening') :
     c.state === 'ended' ? 'Call ended' : 'Ready';
 
   return (
     <div className="wrap">
       <nav className="top">
-        <span className="brand">Parley</span>
+        <span className="brand">Sunline</span>
         <span className="label">Voice lead desk · Sunfield Solar (fictional)</span>
       </nav>
 
       <header className="hero">
         <h1>Call the front desk. <em>Watch the lead fill in.</em></h1>
-        <p>Parley is a voice agent that answers for a made-up home solar installer. It asks a few questions, decides whether you are a fit, and takes a callback request.</p>
+        <p>Sunline is a voice agent that answers for a made-up home solar installer. It asks a few questions, decides whether you are a fit, and takes a callback request.</p>
       </header>
 
       <main className="desk">
@@ -118,7 +118,7 @@ export default function App() {
             <p className="label status"><span className={'dot ' + c.state} />{status}</p>
             <Wave level={c.level} active={c.state === 'live'} />
             <div className="actions">
-              {!live && hasKey && <button className="btn" onClick={c.start}>{c.state === 'ended' ? 'Call again' : 'Talk to Parley'}</button>}
+              {!live && hasKey && <button className="btn" onClick={c.start}>{c.state === 'ended' ? 'Call again' : 'Talk to Sunline'}</button>}
               {!live && <button className={hasKey ? 'btn ghost' : 'btn'} onClick={c.replay}>Play a scripted call</button>}
               {live && <button className="btn stop" onClick={c.stop}>End</button>}
               {c.state === 'live' && c.mode === 'call' && <button className="btn ghost" onClick={c.toggleMute}>{c.muted ? 'Unmute' : 'Mute'}</button>}
@@ -130,7 +130,7 @@ export default function App() {
           <div className="transcript" aria-live="polite" ref={log}>
             {c.lines.length === 0 && <p className="empty">The conversation appears here.</p>}
             {c.lines.map((l, i) => (
-              <p key={i} className={l.role + (l.final ? '' : ' partial')}><span className="label">{l.role === 'agent' ? 'Parley' : 'You'}</span>{l.text}</p>
+              <p key={i} className={l.role + (l.final ? '' : ' partial')}><span className="label">{l.role === 'agent' ? 'Sunline' : 'You'}</span>{l.text}</p>
             ))}
           </div>
         </section>
@@ -142,7 +142,7 @@ export default function App() {
 
       <footer className="foot label">
         <span>Built by Anel Bazarbayeva with Vapi, React and TypeScript</span>
-        <a href="https://www.anel.codes/projects/parley">Case study ↗</a>
+        <a href="https://www.anel.codes/projects/sunline">Case study ↗</a>
       </footer>
     </div>
   );

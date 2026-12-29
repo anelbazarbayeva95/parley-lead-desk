@@ -19,12 +19,12 @@ export interface Lead {
 export const EMPTY_LEAD: Lead = { status: 'qualifying' };
 
 export const FIRST_MESSAGE =
-  'Thanks for calling Sunfield Solar. This is Parley, an AI assistant. Are you calling about solar for your home?';
+  'Thanks for calling Sunfield Solar. This is Sunline, an AI assistant. Are you calling about solar for your home?';
 
 // The assistant is sent inline with each call, so this repo is the single
-// source of truth for how Parley behaves in the app.
+// source of truth for how Sunline behaves in the app.
 export const assistant = {
-  name: 'Parley (lead desk)',
+  name: 'Sunline (lead desk)',
   firstMessage: FIRST_MESSAGE,
   firstMessageMode: 'assistant-speaks-first',
   model: {

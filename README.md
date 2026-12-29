@@ -1,6 +1,6 @@
-# Parley · Voice lead desk
+# Sunline · Voice lead desk
 
-A small web app for talking to Parley, a voice agent that qualifies inbound leads for Sunfield Solar, a fictional home solar installer. You speak to the agent in the browser and the lead card fills in while you talk.
+A small web app for talking to Sunline, a voice agent that qualifies inbound leads for Sunfield Solar, a fictional home solar installer. You speak to the agent in the browser and the lead card fills in while you talk.
 
 ## How it works
 
