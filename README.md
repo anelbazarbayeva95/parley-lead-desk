@@ -20,4 +20,4 @@ npm run dev
 
 ## Deploy
 
-Any static host works (`npm run build` outputs `dist/`). On Vercel, import the repo and add `VITE_VAPI_PUBLIC_KEY` as an environment variable. In the Vapi dashboard, restrict the public key to the deployed domain, since every call spends Vapi credits.
+The repo deploys itself to GitHub Pages: `.github/workflows/pages.yml` builds and publishes on every push to `main`. One-time setup in the repository settings: under Pages, set the source to "GitHub Actions"; under Secrets and variables, Actions, Variables, add `VITE_VAPI_PUBLIC_KEY` (the public key, never the private one). Without the variable the site still works, but only the scripted call is available. In the Vapi dashboard, restrict the public key to the deployed domain, since every call spends Vapi credits. Any other static host works too (`npm run build` outputs `dist/`).
