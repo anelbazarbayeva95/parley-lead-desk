@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <rect width="100" height="100" rx="22" fill="#16150f"/>
+  <text x="50" y="52" dy=".35em" text-anchor="middle" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="70" font-style="italic" fill="#f5f3ee">A</text>
+  <circle cx="76" cy="72" r="6" fill="#d4421a"/>
+</svg>
